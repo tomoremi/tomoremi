@@ -10,7 +10,7 @@
   
 <p align="center"> <img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/b78c998c-6ff3-4485-87ed-d0cffaef5e8c" />
 
-<p align="center"> <img width="20" height="30" alt="image" src="https://github.com/user-attachments/assets/2681276a-425b-4aee-a013-15b5007c82f3" /> ..i like alot of things, but i cant list all of them here. sorry!
+<p align="center"> ..i like alot of things, but i cant list all of them here. sorry!
 
 <p align="center"> i am VERY fond of wlw ships, and i love reading yuri 🤍
 <p align="center"> I like to draw, but not very often
@@ -20,7 +20,7 @@
 
 <p align="center"> <img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/b78c998c-6ff3-4485-87ed-d0cffaef5e8c" />
   
-<p align="center"> <img width="20" height="30" alt="image" src="https://github.com/user-attachments/assets/2681276a-425b-4aee-a013-15b5007c82f3" /> im very awkward and shy around new people, but despite this i will try my best to converse with you :'-) i apologise if my replies seem dry.
+<p align="center"> im very awkward and shy around new people, but despite this i will try my best to converse with you :'-) i apologise if my replies seem dry.
 <p align="center"> like 50% of the time ill be active on pt when im not busy irl with work and personal issues. i'm also offtab most of the time so i wont get back to you very quickly, sorry
 <p align="center"> if you make me feel uncomfortable i wont hesitate to block you. i block freely, i do not have a proper dni list, all i ask from you is to just be a decent person :-). if you're under 16 please do not interact with me, sorry
   

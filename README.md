@@ -6,7 +6,7 @@
 
 <img width="1000" height="4" alt="image" src="https://github.com/user-attachments/assets/79c6a17d-be51-480b-a09a-be8588588be5" />
 
-<p align="center"> hello! my name is remiel/seraphi!!!!!!!!!!!
+<p align="center"> hello! my name is remiel/seraphi
   
 <p align="center"> <img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/b78c998c-6ff3-4485-87ed-d0cffaef5e8c" />
 

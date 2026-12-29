@@ -4,7 +4,6 @@
 
 
 
-<img width="1000" height="4" alt="image" src="https://github.com/user-attachments/assets/79c6a17d-be51-480b-a09a-be8588588be5" />
 
 <p align="center"> hello! my name is remiel/seraphi
   

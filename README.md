@@ -15,7 +15,6 @@
 <p align="center"> I like to draw, but not very often
 <p align="center"><img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/44830060-8ae7-4510-9003-67e8574b86b4" />
 
-<img width="1000" height="4" alt="image" src="https://github.com/user-attachments/assets/e205af88-9fb8-4647-9869-a7ab07dca991" />
 
 <p align="center"> <img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/b78c998c-6ff3-4485-87ed-d0cffaef5e8c" />
   
@@ -25,7 +24,7 @@
   
 <p align="center"><img width="630" height="30" alt="image" src="https://github.com/user-attachments/assets/44830060-8ae7-4510-9003-67e8574b86b4" />
 
-<img width="1000" height="4" alt="image" src="https://github.com/user-attachments/assets/e205af88-9fb8-4647-9869-a7ab07dca991" />
+
 
 
 
